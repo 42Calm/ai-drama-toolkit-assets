@@ -4,7 +4,7 @@
 
 ## 下载
 
-👉 **[800+克隆必备音色素材合集_无广告图.7z（342 MB）](https://github.com/42Calm/ai-drama-toolkit-assets/releases/latest)**
+👉 **[800-voice-clone-pack.7z（342 MB）](https://github.com/42Calm/ai-drama-toolkit-assets/releases/download/v1.0/800-voice-clone-pack.7z)**
 
 - 已剔除原素材包内的 16 张广告图片
 - 下载后右键解压即可
